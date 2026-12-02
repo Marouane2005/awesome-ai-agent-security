@@ -118,6 +118,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 
 *Gateways and guardrails detecting hostile instructions in user prompts and untrusted web inputs.*
 
+- [grounded-screen](https://github.com/argus-forge/grounded-screen) - Screens tool results for prompt injection before an agent reads them.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - NVIDIA's open-source toolkit for adding programmable guardrails to LLM conversational systems.
 - [Llama Guard 3](https://github.com/meta-llama/llama-recipes) - Meta's fine-tuned model for input/output safety classification.
 - [Rebuff](https://github.com/protectai/rebuff) - Multi-layer prompt injection defense incorporating heuristic filtering, LLM detection, and vector canary tokens.
