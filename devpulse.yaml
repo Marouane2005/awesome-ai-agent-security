@@ -1,0 +1,13 @@
+# DevPulse service manifest. Grades this repo's production-readiness gates.
+# Docs: https://ritualdev.in/docs
+service: awesome-ai-agent-security
+tier: tier-3
+owner: security@ritualdev.in
+ecosystems:
+  - npm
+  - github-actions
+gates:
+  minOpenSsfScore: 7.0
+  maxCriticalCves: 0
+  minCrashFreeRate: 99.0
+  requireSlsaProvenance: false
