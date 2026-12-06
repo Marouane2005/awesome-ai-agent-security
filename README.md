@@ -281,7 +281,14 @@ To the extent possible under law, [RitualDev Lab](https://ritualdev.in) has waiv
         <img src="https://github.com/soch-ship-it.png" width="70" style="border-radius: 50%;" alt="soch-ship-it"/><br />
         <sub><b>soch-ship-it</b></sub>
       </a><br />
-      <sub>🔍 Soloknuckle (PR #23)</sub>
+      <sub>🔍 Soloknuckle (PR #25)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/argus-forge">
+        <img src="https://github.com/argus-forge.png" width="70" style="border-radius: 50%;" alt="argus-forge"/><br />
+        <sub><b>argus-forge</b></sub>
+      </a><br />
+      <sub>👁️ Grounded Screen (PR #27)</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/sergiofrancovel">
